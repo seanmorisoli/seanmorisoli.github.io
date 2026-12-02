@@ -50,6 +50,7 @@ h3 { margin-bottom: 7px; font-size: 1.08rem; letter-spacing: -.02em; }
 .project-image-wrap { width: 140px; height: 120px; display: grid; place-items: center; overflow: hidden; border: 1px solid #303036; background: #232329; }
 .project-image-wrap img { width: 100%; height: 100%; object-fit: cover; }
 .paceify-image img { object-position: center 40%; }
+.leetvision-image img { width: calc(100% - 12px); height: calc(100% - 12px); object-fit: contain; transform: translateY(-6px); }
 .project-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
 .project-copy p { margin-bottom: 13px; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
